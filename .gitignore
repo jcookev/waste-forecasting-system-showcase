@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+.env
+.env.*
+!.env.example
+venv/
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Model files (too large for git)
+models/*.pkl
+models/*.joblib
+!models/.gitkeep
+
+# Data files (too large for git)
+data/*
+!data/.gitkeep
